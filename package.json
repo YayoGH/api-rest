@@ -1,0 +1,19 @@
+{
+  "name": "taskmanager-web",
+  "private": true,
+  "version": "1.0.0",
+  "description": "Monorepo base para TaskManager Web",
+  "workspaces": [
+    "frontend",
+    "backend"
+  ],
+  "scripts": {
+    "dev:frontend": "npm run dev --workspace frontend",
+    "dev:backend": "npm run dev --workspace backend",
+    "check:frontend": "npm run check --workspace frontend",
+    "check:backend": "npm run check --workspace backend"
+  },
+  "engines": {
+    "node": ">=20"
+  }
+}
